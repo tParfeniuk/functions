@@ -3,8 +3,7 @@ def credit_score(income,debt):
         return 'Відмовлено: некоректний дохід'
     elif debt*100/income>40:
         return "Відмовлено: високе кредитне навантаження"
-    else:
-        return "Схвалено"
+    return "Схвалено"
 
 m,n=map(int,input().split())
 credit=credit_score(m,n)
